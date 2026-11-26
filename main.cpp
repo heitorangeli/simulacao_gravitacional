@@ -75,8 +75,8 @@ int main() {
         DrawText(TextFormat("distance: %g M", distance), 10, 10, 20, WHITE);
         DrawText(TextFormat("force: %g N", force.x), 10, 35, 20, WHITE);
         DrawText(TextFormat("speed red: %g m/s", sqrt(A.speed.x * A.speed.x + A.speed.y * A.speed.y)), 10, 60, 20, WHITE);
-        DrawText(TextFormat("speed blue: %g", sqrt(B.speed.x * B.speed.x + B.speed.y * B.speed.y)), 10, 85, 20, WHITE);
-        DrawText(TextFormat("acceleration red: %g", sqrt(A.acceleration.x * A.acceleration.x + A.acceleration.y * A.acceleration.y)), 10, 110, 20, WHITE);
+        DrawText(TextFormat("speed yellow: %g", sqrt(B.speed.x * B.speed.x + B.speed.y * B.speed.y)), 10, 85, 20, WHITE);
+        DrawText(TextFormat("acceleration yellow: %g", sqrt(A.acceleration.x * A.acceleration.x + A.acceleration.y * A.acceleration.y)), 10, 110, 20, WHITE);
         DrawText(TextFormat("acceleration blue: %g", sqrt(B.acceleration.x * B.acceleration.x + B.acceleration.y * B.acceleration.y)), 10, 135, 20, WHITE);
         DrawFPS(10, 160);
         EndDrawing();
