@@ -1,6 +1,6 @@
 ﻿# simulacao_gravitacional
 ## Simulação gravitacional entre 2 objetos utilizando raylib e C++
-![print](docs/print.png)
+![print](docs/print2.png)
 ### Aqui considerei algumas medidas para tornar a visualização possível:
 - 10000km = 1 px = 10.0000.000 m
 - 1 unidade de massa(unm) = 10^24kg
