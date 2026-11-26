@@ -13,5 +13,5 @@
   |Vermelho|60|6*10^25|1000
   |Amarelo|1000|10^27|
 
-### Para testar a simulação com os valores definidos acima, basta baixar o executável
+### Para testar a simulação com os valores definidos acima, basta realizar o download de "main.exe' e executá-lo
 ### As velocides e massas dos objetos podem ser alteradas sem perda de sentido físico da simulação
